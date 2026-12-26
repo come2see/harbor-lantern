@@ -7,7 +7,7 @@ app:
   id: "7722660380547416107"
   name: "Harbor Lantern 港灯计数器"
   # Required, max 80 characters
-  slogan: "轻点一次，计数加一。"
+  slogan: "点一下，加一，随手记录次数。"
   # Required, max 1000 characters
   description: "一个简单的计数工具。每点一次加一按钮，屏幕上的数字就会增加一。"
   # Required, select exactly 1 preset content tag key (avoid vibelab_server_all_apps_type_other when a specific tag applies):
@@ -41,9 +41,9 @@ app:
 
 version:
   # Required, max 50 characters (e.g. "1.0.0")
-  name: "0.1.0"
+  name: "0.1.1"
   # Required, max 1000 characters
-  notes: "首次发布，支持点击按钮累加计数。"
+  notes: "为计数文本添加无障碍更新提示，方便使用屏幕阅读器时跟踪次数。"
   # Optional: contact email, max 155 bytes
   contact_email: ""
   # Optional: review notes, max 1000 characters
