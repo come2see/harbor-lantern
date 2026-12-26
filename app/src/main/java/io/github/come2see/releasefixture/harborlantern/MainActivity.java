@@ -25,14 +25,14 @@ public final class MainActivity extends Activity {
         root.setFitsSystemWindows(true);
 
         TextView title = new TextView(this);
-        title.setText("Harbor Lantern");
+        title.setText(R.string.app_name);
         title.setTextColor(0xFF12647C);
         title.setTextSize(26);
         title.setGravity(Gravity.CENTER);
         root.addView(title);
 
         TextView version = new TextView(this);
-        version.setText("Version " + BuildConfig.VERSION_NAME + " (" + BuildConfig.VERSION_CODE + ")");
+        version.setText(getString(R.string.version_label, BuildConfig.VERSION_NAME, BuildConfig.VERSION_CODE));
         version.setTextSize(18);
         version.setGravity(Gravity.CENTER);
         root.addView(version);
@@ -41,14 +41,14 @@ public final class MainActivity extends Activity {
         status.setTextSize(22);
         status.setGravity(Gravity.CENTER);
         status.setPadding(0, pad, 0, pad);
-        status.setText("Count: " + count);
+        status.setText(getString(R.string.count_label, count));
         root.addView(status);
 
         Button button = new Button(this);
-        button.setText("Add " + BuildConfig.COUNTER_STEP);
+        button.setText(getString(R.string.add_label, BuildConfig.COUNTER_STEP));
         button.setOnClickListener(v -> {
             count += BuildConfig.COUNTER_STEP;
-            status.setText("Count: " + count);
+            status.setText(getString(R.string.count_label, count));
         });
         root.addView(button);
         setContentView(root);
